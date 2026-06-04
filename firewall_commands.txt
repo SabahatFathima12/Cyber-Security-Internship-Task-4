@@ -1,0 +1,22 @@
+Task 4 – Firewall Configuration Commands
+
+1. Check firewall status
+   sudo ufw status
+
+2. Enable firewall
+   sudo ufw enable
+
+3. Allow SSH traffic
+   sudo ufw allow 22/tcp
+
+4. Block Telnet traffic
+   sudo ufw deny 23/tcp
+
+5. View active rules
+   sudo ufw status numbered
+
+6. Remove test rule
+   sudo ufw delete <rule_number>
+
+7. Verify final rules
+   sudo ufw status verbose
